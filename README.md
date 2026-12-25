@@ -35,4 +35,4 @@ El proyecto continúa en desarrollo, con aspectos de funcionamiento e integraci�
 
 ## Autoría y participación
 
-Proyecto desarrollado en equipo. Participación integral en las distintas etapas: diseño 3D, integración electrónica, programación y desarrollo del prototipo.
+Proyecto desarrollado en equipo por Antonella Lattandi y Joaquín Folmer. Participación integral en las distintas etapas: diseño 3D, integración electrónica, programación y desarrollo del prototipo.
